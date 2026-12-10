@@ -95,11 +95,16 @@ title: Simulating Narrative
         "place": "#locBeginning##locMiddle##locEnd#",
         "orientation": "is #direction# along the #landscape#.",
         "setSize": ["hamlet", "village", "city", "metropolis", "ghost town"],
-        "setFounders": ["gremlins", "witches", "protestants"],
+        "setFounders": ["gremlins", "witches", "protestants", "people", "wizards", "students", "kids"],
         "setFoundingYear": ["4012", "512", "9", "234", "1"],
         "founding": `The #setSize# was first founded by #setFounders# in #setFoundingYear#`,
         "setIndustry": ["fishing", "mining", "foresting", "truth-telling", "tourism", "art"],
-        "story": "#place.capitalize# is #direction# along the #landscape#. #founding#."
+        "story": "#place.capitalize# is #direction# along the #landscape#. #founding#.",
+        "summaryA": "#place.capitalize# is a #setSize# filled with #setFounders#.",
+        "summaryB": "",
+        "summaryC": "",
+        "summaryD": "",
+        "summary": ["#summaryA#", "#summaryB#", "#summaryC#", "#summaryD#"]
     });
 
     grammar.addModifiers(tracery.baseEngModifiers);

@@ -9,185 +9,36 @@ layout: default
 </div>
 <div class="row z-4 position-relative">
     <div class="col-sm-8">
-        <h2 class="mt-0">ITP Blog</h2>
+        <h1 class="mt-0">Matthew Blanco's ITP Blog</h1>
+        <p class="col-8">
+            Throughout ITP it's common for classes to require individual blogs. I like the practice in theory, but as
+            each semester progresses I find it hard to keep up. However, the sections below are an attempt to document
+            my time, process, and progress over the past two years.
+        </p>
         <div class="row">
             <div class="container">
-                <h3>Fall 2026</h3>
-                <div class="row">
-                    <h5>Thesis: Research & Development</h5>
-                    <ul>
-                        {% for post in site.posts %}
-                        {% if post.category == 'thesis' %}
-                        <div class="col-12">
-                            <a href="{{ post.url | relative_url }}">
-                                <p>{{ post.title }}</p>
-                            </a>
-                        </div>
-                        {% endif %}
-                        {% endfor %}
-                    </ul>
-                </div>
-                <div class="row">
-                    <h5>Friction by Design: A Critical AI Studio</h5>
-                    <ul>
-                        {% for post in site.posts %}
-                        {% if post.category == 'friction' %}
-                        <div class="col-12">
-                            <a href="{{ post.url | relative_url }}">
-                                <p>{{ post.title }}</p>
-                            </a>
-                        </div>
-                        {% endif %}
-                        {% endfor %}
-                    </ul>
-                </div>
-                <div class="row">
-                    <h5>Computational Approaches to Narrative</h5>
-                    <ul>
-                        {% for post in site.posts %}
-                        {% if post.category == 'catn' %}
-                        <div class="col-12">
-                            <a href="{{ post.url | relative_url }}">
-                                <p>{{ post.title }}</p>
-                            </a>
-                        </div>
-                        {% endif %}
-                        {% endfor %}
-                    </ul>
-                </div>
-                <div class="row">
-                    <h5>Fabricating Mechanical Automata</h5>
-                    <ul>
-                        {% for post in site.posts %}
-                        {% if post.category == 'automata' %}
-                        <div class="col-12">
-                            <a href="{{ post.url | relative_url }}">
-                                <p>{{ post.title }}</p>
-                            </a>
-                        </div>
-                        {% endif %}
-                        {% endfor %}
-                    </ul>
-                </div>
+                <h2 class="semester-section mt-3">Fall 2026</h2>
+                {% include course_dropdown.html title="Thesis: Research & Development" category="thesis" %}
+                {% include course_dropdown.html title="Friction by Design: A Critical AI Studio" category="friction" %}
+                {% include course_dropdown.html title="Computational Approaches to Narrative" category="catn" %}
+                {% include course_dropdown.html title="Fabricating Mechanical Automata" category="automata" %}
             </div>
             <div class="container">
-                <h3>Spring 2026</h3>
-                <div class="row">
-                    <h5>
-                        Energy
-                    </h5>
-                    <ul>
-                        {% for post in site.posts %}
-                        {% if post.category == 'energy' %}
-                        <div class="col-12">
-                            <a href="{{ post.url | relative_url }}">
-                                <p>{{ post.title }}</p>
-                            </a>
-                        </div>
-                        <!-- {{ post.excerpt }} -->
-                        {% endif %}
-                        {% endfor %}
-                    </ul>
-                </div>
-                <div class="row">
-                    <h5>
-                        Nature of Code
-                    </h5>
-                    <ul>
-                        {% for post in site.posts %}
-                        {% if post.category == 'noc' %}
-                        <div class="col-12">
-                            <a href="{{ post.url | relative_url }}">
-                                <p>{{ post.title }}</p>
-                            </a>
-                        </div>
-                        <!-- {{ post.excerpt }} -->
-                        {% endif %}
-                        {% endfor %}
-                    </ul>
-                </div>
-                <div class="row">
-                    <h5>
-                        Intangible Interactions
-                    </h5>
-                    <ul>
-                        {% for post in site.posts %}
-                        {% if post.category == 'intangible' %}
-                        <div class="col-12">
-                            <a href="{{ post.url | relative_url }}">
-                                <p>{{ post.title }}</p>
-                            </a>
-                        </div>
-                        <!-- {{ post.excerpt }} -->
-                        {% endif %}
-                        {% endfor %}
-                    </ul>
-                </div>
+                <h2 class="semester-section mt-3">Spring 2026</h2>
+                {% include course_dropdown.html title="Energy" category="energy" %}
+                {% include course_dropdown.html title="Nature of Code" category="noc" %}
+                {% include course_dropdown.html title="Intangible Interactions" category="intangible" %}
             </div>
         </div>
         <div class="row">
             <div class="container">
-                <h3 class="mt-3">
+                <h2 class="semester-section mt-3">
                     Fall 2025
-                </h3>
-                <h5>
-                    Physical Computing
-                </h5>
-                <ul>
-                    {% for post in site.posts %}
-                    {% if post.category == 'pcomp' %}
-                    <div class="col-12">
-                        <a href="{{ post.url | relative_url }}">
-                            <p>{{ post.title }}</p>
-                        </a>
-                    </div>
-                    <!-- {{ post.excerpt }} -->
-                    {% endif %}
-                    {% endfor %}
-                </ul>
-                <h5>
-                    Intro to Computational Media: Media
-                </h5>
-                <ul>
-                    {% for post in site.posts %}
-                    {% if post.category == 'icm' %}
-                    <div class="col-12">
-                        <a href="{{ post.url | relative_url }}">
-                            <p>{{ post.title }}</p>
-                        </a>
-                    </div>
-                    <!-- {{ post.excerpt }} -->
-                    {% endif %}
-                    {% endfor %}
-                </ul>
-                <h5>
-                    Intro to Fabrication
-                </h5>
-                <ul>
-                    {% for post in site.posts %}
-                    {% if post.category == 'fab' %}
-                    <div class="col-12">
-                        <a href="{{ post.url | relative_url }}" class="col-12">
-                            <p>{{ post.title }}</p>
-                        </a>
-                    </div>
-                    {% endif %}
-                    {% endfor %}
-                </ul>
-                <h5>
-                    Applications
-                </h5>
-                <ul>
-                    {% for post in site.posts %}
-                    {% if post.category == 'applications' %}
-                    <div class="col-12">
-                        <a href="{{ post.url | relative_url }}" class="col-12">
-                            <p>{{ post.title }}</p>
-                        </a>
-                    </div>
-                    {% endif %}
-                    {% endfor %}
-                </ul>
+                </h2>
+                {% include course_dropdown.html title="Physical Computing" category="pcomp" %}
+                {% include course_dropdown.html title="Intro to Computational Media: Media" category="icm" %}
+                {% include course_dropdown.html title="Intro to Fabrication" category="fab" %}
+                {% include course_dropdown.html title="Applications" category="applications" %}
             </div>
         </div>
     </div>
@@ -196,4 +47,13 @@ layout: default
     window.addEventListener("load", () => {
         renderElements();
     })
+
+    // Toggle course dropdowns; the open/close animation is handled in CSS
+    document.querySelectorAll(".course-toggle").forEach((toggle) => {
+        toggle.addEventListener("click", () => {
+            const isOpen = toggle.getAttribute("aria-expanded") === "true";
+            toggle.setAttribute("aria-expanded", String(!isOpen));
+            toggle.closest(".course").classList.toggle("is-open", !isOpen);
+        });
+    });
 </script>

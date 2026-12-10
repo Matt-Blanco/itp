@@ -1,0 +1,23 @@
+<div class="row course">
+    <h3 class="course-heading">
+        <button class="course-toggle" type="button" aria-expanded="false" aria-controls="course-{{ include.category }}">
+            <span>{{ include.title }}</span>
+            <span class="course-caret" aria-hidden="true"></span>
+        </button>
+    </h3>
+    <div class="course-panel" id="course-{{ include.category }}">
+        <div class="course-panel-inner">
+            <ul>
+                {% for post in site.posts %}
+                {% if post.category == include.category %}
+                <div class="col-12">
+                    <a href="{{ post.url | relative_url }}">
+                        <p>{{ post.title }}</p>
+                    </a>
+                </div>
+                {% endif %}
+                {% endfor %}
+            </ul>
+        </div>
+    </div>
+</div>
