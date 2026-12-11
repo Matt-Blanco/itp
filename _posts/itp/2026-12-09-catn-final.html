@@ -1,0 +1,69 @@
+---
+active_section: itp
+layout: default
+author: Matt
+category: catn
+title: Cartography as a Generative Medium
+---
+
+{% include blog_home.html %}
+
+<div class="row">
+    <div class="col-10 mx-auto">
+        <p>
+            For my final project I decided to shift away from my originally proposed idea. Originally I was thinking of
+            exploring the ways physical objects can break their simulated counterparts. However, the idea was too broad
+            and
+            I wasn't sure how to explore it in the timeframe for the project.
+        </p>
+        <p>
+            Instead, I was inspired by Emily Short's work Epitaph and Annals of the Parrigues and the class discussion
+            around travelouges and exploring worldbuilding through simulation. I also enjoy maps and felt a generative
+            travelouge could be supported by a map in the previous homework sketch I also created an initial iteration
+            of the generative world that I used as a starting point for the project.
+        </p>
+    </div>
+</div>
+
+<div class="mb-2 col-8 mx-auto">
+    <video class="img-fluid shadow"
+        src="{{ '/assets/images/itp-blog/catn/final/sketch-recording.mov' | relative_url }}"></video>
+</div>
+
+<div class="row">
+    <div class="col-10 mx-auto">
+        <p>
+            With a simple foundation I took it into P5 to combine with Tracery to procedurally generate both the map and
+            locations as people press various arrow keys. From the last assignment, Eshaan and Guy suggested
+            incorporating changes to locations as they are re-visited which I may implement in a more robust version of
+            the map.
+        </p>
+        <p>
+            The P5 sketch began as a simple circle with noise. Before pressing any button the "coast" of the newest cell
+            isn't set until an arrow key is pressed. Once the interactions in the sketch were in place for the map I
+            began expanding on the Tracery grammery to generate a place or environment whenever the map expanded. As a
+            map, the project is inspired by medieval maps that are filled with illustrations and inaccuracies. These old
+            maps relied on loose stories than geographic accuracy to inform people how to travel across different lands
+        </p>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-10 mx-auto">
+        <img src="{{ 'assets/images/itp-blog/catn/final/Screenshot 2026-12-03 at 6.13.00 PM.png' | relative_url }}"
+            class="my-3" />
+        <p>
+            Originally the sketch was very bare, and didnt necessarilly feel like a map. To make it more illustrative, I
+            found a repeating ocean pattern. The illustration isn't perfect, but it made the project feel more story-like.
+        </p>
+        <p>
+            Code for the whole project can also be found at: <a href="https://github.com/Matt-Blanco/a-generative-travelouge" target="_blank">on a GitHub repository</a>
+        </p>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-10 mx-auto vh-100">
+        <iframe class="shadow col-12 h-75 my-3" src="https://mattblanco.me/a-generative-travelouge/"></iframe>
+    </div>
+</div>
